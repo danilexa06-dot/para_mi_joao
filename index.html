@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para ti 💙</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<script>
+let password = prompt("Ingresa la contraseña 💙");
+
+if(password !== "1801"){
+    document.body.innerHTML = "<h1 style='text-align:center; margin-top:50px;'>Acceso denegado 💔</h1>";
+}
+</script>
+
+<div class="container">
+    <h1>Para ti 💙</h1>
+    <img src="foto1.jpeg" alt="Nosotros 💖" class="foto">
+    
+    <p class="mensaje">
+        Hola mi amorcito 💖<br><br>
+        Quería hacer algo especial para ti,  
+        algo en lo que más o menos soy buena, algo hecho con cariño 🥹<br><br>
+        Gracias por hacerme feliz(excepto cuando me haces renegar) 
+        y por cada momento que compartimos (videollamada) jejeje✨<br><br>
+        Te quiero muchísimo 💙
+    </p>
+
+    <button onclick="mostrarSorpresa()">Haz clic aquí 💖</button>
+
+    <p id="sorpresa" class="oculto">
+        Mi Joao, mio solo mio, TE QUIERO MUCHOOOOO 💕
+    </p>
+</div>
+
+<script>
+function mostrarSorpresa(){
+    document.getElementById("sorpresa").style.display = "block";
+}
+</script>
+
+</body>
+</html>
